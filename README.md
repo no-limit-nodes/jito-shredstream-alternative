@@ -346,6 +346,16 @@ MIT. See [LICENSE](./LICENSE).
 
 Need help planning a migration? [Talk to the NoLimitNodes team](https://nolimitnodes.com/talk-to-sales).
 
+## Related repositories
+
+More open-source tools from NoLimitNodes:
+
+- [jito-shredstream-proxy-setup](https://github.com/no-limit-nodes/jito-shredstream-proxy-setup): Install and run the Jito shredstream proxy on Linux
+- [shredstream-proxy](https://github.com/no-limit-nodes/shredstream-proxy): Drop-in fork of jito-shredstream-proxy in Rust
+- [Shred_Bench](https://github.com/no-limit-nodes/Shred_Bench): Compare raw Solana shred feeds on one host
+
+See [all NoLimitNodes repositories](https://github.com/no-limit-nodes).
+
 ---
 
 <p align="center">
